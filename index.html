@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANOANIMUS // FINAL</title>
+
+<style>
+body {
+    background: #000;
+    color: #ccc;
+    font: 15px Consolas, monospace;
+    padding: 18px;
+}
+
+input {
+    background: #000;
+    color: #ccc;
+    border: none;
+    outline: none;
+    font: inherit;
+    width: 250px;
+    caret-color: #ccc;
+}
+
+a {
+    color: #ccc;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #fff;
+}
+
+#status {
+    margin-top: 20px;
+    white-space: pre-line;
+    line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+
+ANOANIMUS SYSTEM<br>
+-----------------<br><br>
+
+FINAL RECORD / 012<br><br>
+
+ARCHIVE STATUS: INCOMPLETE<br>
+ACCESS RESTRICTED.<br><br>
+
+All recovered fragments have been processed.<br>
+Final authorization required.<br><br>
+
+C:\ANOANIMUS&gt;
+
+<form id="answerForm" style="display:inline;">
+<input
+    id="answer"
+    type="text"
+    autocomplete="off"
+    autocorrect="off"
+    spellcheck="false"
+    autofocus
+>
+</form>
+
+<div id="status"></div>
+
+<script>
+(function () {
+    const _0x71a = document.getElementById("answerForm");
+    const _0x82b = document.getElementById("answer");
+    const _0x93c = document.getElementById("status");
+
+    let _0xa4d = false;
+
+    const _0xb5e = [83, 84, 65, 68, 73, 79, 78]
+        .map(x => String.fromCharCode(x)).join("");
+
+    const _0xc6f = [
+        104,116,116,112,115,58,47,47,100,105,
+        115,99,111,114,100,46,103,103,47,
+        110,83,53,84,118,98,119,56,85,98
+    ].map(x => String.fromCharCode(x)).join("");
+
+    const _0xd7a = (s) =>
+        s.trim().toUpperCase().split("").reverse().reverse().join("");
+
+    _0x71a.addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        if (_0xa4d) return;
+
+        if (_0xd7a(_0x82b.value) === _0xb5e) {
+            _0xa4d = true;
+
+            _0x93c.innerHTML =
+                "ACCESS GRANTED.<br>" +
+                "FINAL AUTHORIZATION ACCEPTED.<br><br>" +
+                "THE ARCHIVE IS NO LONGER HERE.<br>" +
+                "THE FINAL RECORD HAS BEEN TRANSFERRED.<br><br>" +
+                '<a href="' + _0xc6f + '" target="_blank" rel="noopener noreferrer">' +
+                "ACCESS FINAL ARCHIVE</a>";
+        } else {
+            _0x93c.textContent = "ACCESS DENIED.";
+        }
+
+        _0x82b.value = "";
+    });
+})();
+</script>
+
+</body>
+</html>
